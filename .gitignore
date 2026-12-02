@@ -1,0 +1,16 @@
+# Gradle y Kotlin
+.gradle/
+.kotlin/
+build/
+
+# IntelliJ y archivos locales
+/.idea/
+*.iml
+/out/
+/.claude/napkin.md
+
+# Variables de entorno locales
+.env
+.env.*
+!.env.example
+!.env.*.example
