@@ -1,0 +1,3 @@
+package personal.finance.assistant.core
+
+interface IArtificialInteligenceModel
