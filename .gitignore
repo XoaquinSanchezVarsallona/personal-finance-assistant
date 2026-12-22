@@ -2,6 +2,7 @@
 .gradle/
 .kotlin/
 build/
+/app/bin/
 
 # IntelliJ y archivos locales
 /.idea/
